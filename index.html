@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brick Breaker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-shell">
+    <header id="hud">
+      <div class="hud-item"><span class="hud-label">SCORE</span><span id="score">0</span></div>
+      <div class="hud-item"><span class="hud-label">LEVEL</span><span id="level">1</span></div>
+      <div class="hud-item"><span class="hud-label">LIVES</span><span id="lives">3</span></div>
+      <div class="hud-item"><span class="hud-label">BEST</span><span id="best">0</span></div>
+    </header>
+
+    <div id="canvas-wrap">
+      <canvas id="game" width="800" height="600"></canvas>
+
+      <!-- Active power-up indicators -->
+      <div id="active-effects"></div>
+
+      <!-- Overlay screens -->
+      <div id="overlay" class="overlay">
+        <div class="overlay-card">
+          <h1 id="overlay-title">BRICK BREAKER</h1>
+          <p id="overlay-text">
+            Clear every brick to advance. Catch the good drops, dodge the bad ones.
+          </p>
+          <div id="legend"></div>
+          <button id="overlay-btn">START GAME</button>
+          <p class="controls-hint">
+            Move: <b>Mouse</b> / <b>← →</b> &nbsp;·&nbsp; Launch: <b>Space</b> / <b>Click</b> &nbsp;·&nbsp; Pause: <b>P</b>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
